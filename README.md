@@ -16,4 +16,16 @@ The company operates multiple stores across regions and needed clear visibility 
 - Detected seasonal sales patterns and high-margin products
 
 ## 📸 Dashboard Preview
-![Dashboard Screenshot](screenshots/overview.png)
+
+### Sales Insights
+![Sales Insights](Screenshots/Sales%20Insights%20Dashboard.png)
+
+### Store Performance
+![Store Performance](Screenshots/Store%20Performance%20Dashboard.png)
+
+### CX Demographics
+![CX Demographics](Screenshots/CX%20Demographics%20Dashboard.png)
+
+### Product Performance
+![Product Performance](Screenshots/Product%20Performance%20Dashboard.png)
+
